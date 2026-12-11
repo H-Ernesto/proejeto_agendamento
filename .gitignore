@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.expo/
+.claude/
+supabase/.temp/
+apps/mobile/AGENTS.md
+.DS_Store
+*.log

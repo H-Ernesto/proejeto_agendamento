@@ -1,0 +1,21 @@
+{
+  "name": "clinica-agendamento",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @clinica/web",
+    "dev:api": "npm run dev --workspace @clinica/api",
+    "build": "npm run build --workspace @clinica/web && npm run build --workspace @clinica/api",
+    "test": "npm run test --workspace @clinica/api",
+    "dev:mobile": "npm run start --workspace @clinica/mobile"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
